@@ -19,34 +19,6 @@
 
 ---
 
-### Uora · Permission-aware AI assistant for business systems
-A bilingual Arabic-English assistant that answers business questions over live company data and internal documents.
-- Code-enforced security around the LLM tools: read-only validated SQL, role- and row-level permissions from verified JWT claims.
-- A two-layer guard checks every number against tool results and cites its source and data timestamp.
-- Hybrid RAG (vector + keyword, reranked with BGE-reranker-v2-m3) running on local models.
-
-**Python · FastAPI · Tool Calling · Hybrid RAG · sqlite-vec · JWT/RBAC · SSE · Docker · GitHub Actions**
-<br/>[**Live demo**](https://uora-demo.vercel.app/) · Source code is private (client project)
-
-### HireLens · AI hiring platform with LLM screening and an HR pipeline
-An end-to-end hiring platform built on n8n, with a careers site and an English/Arabic HR console.
-- LLM requirement checks turned into a 0–100 score by a fixed formula in code.
-- CV text treated as untrusted data, with prompt-injection defense and row-level security on every table.
-- A weekly automated benchmark agrees with the expected decision on 32 of 33 CVs.
-
-**n8n · LLM APIs · Prompt Engineering · Supabase (PostgreSQL, RLS) · JavaScript · LLM Evaluation**
-<br/>[**GitHub**](https://github.com/mtf12/HireLens) · [**Live demo**](https://cv-screener-frontend-eight.vercel.app/)
-
-### miniGPT · Bilingual Arabic + English GPT from scratch
-A 35.4M-parameter decoder-only GPT written and trained from scratch in PyTorch on Arabic and English Wikipedia.
-- Full data pipeline: corpus cleaning, language balancing, leak-free splits and a shared 32k byte-level BPE tokenizer.
-- Validation loss cut from 4.32 to 3.81 (perplexity 75 to 45) across three mixed-precision runs.
-
-**Python · PyTorch · Transformers · BPE Tokenizer · Mixed Precision**
-<br/>[**GitHub**](https://github.com/mtf12/minigpt)
-
----
-
 ## 🛠️ Tech stack
 
 <p align="center">
