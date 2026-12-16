@@ -19,8 +19,6 @@
 
 ---
 
-## 🚀 Featured projects
-
 ### Uora · Permission-aware AI assistant for business systems
 A bilingual Arabic-English assistant that answers business questions over live company data and internal documents.
 - Code-enforced security around the LLM tools: read-only validated SQL, role- and row-level permissions from verified JWT claims.
